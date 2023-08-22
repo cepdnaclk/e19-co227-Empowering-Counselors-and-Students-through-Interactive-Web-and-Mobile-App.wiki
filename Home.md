@@ -159,10 +159,10 @@ By combining the power of Flutter, Firebase, and MySQL, the Bloomi Student Suppo
 
 ### Group Members
 
--  E/19/087 Dissanayaka M.A.S.R.[email](mailto:e19087@eng.pdn.ac.lk)
+-  E/19/087 Dissanayaka M.A.S.R. [email](mailto:e19087@eng.pdn.ac.lk)
 -  E/19/260 Neranji W.K.G.A.G. [email](mailto:e19260@eng.pdn.ac.lk)
 -  E/19/465 Dilshan R.M.S. [email](mailto:e19465@eng.pdn.ac.lk)
--  E/19/017 W. Sajani Amanda [email](mailto:e19017@eng.pdn.ac.lk)
+-  E/19/017 Amanda W. S. [email](mailto:e19017@eng.pdn.ac.lk)
 
 
   
