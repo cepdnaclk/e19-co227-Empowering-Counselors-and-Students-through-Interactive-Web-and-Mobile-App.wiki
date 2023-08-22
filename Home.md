@@ -156,9 +156,17 @@ The Bloomi Student Support Web App harnesses the power of modern technologies to
 
 By combining the power of Flutter, Firebase, and MySQL, the Bloomi Student Support Web App delivers an efficient, user-centric, and secure platform for students and counseling staff to connect and engage seamlessly.
 
-###Basic Ui/Ux design
+## UI/UX Design
 
-<p align="center"><img align="center" alt="GIF" src="https://www.figma.com/file/kAQjs6uOJfvEJqCWCJoE8X/mobile-app-1-(Community)?type=design&node-id=0%3A1&mode=design&t=sjHetyNw9fCr3q1M-1"></p>
+For an immersive visual representation of the **BLOOMi** mobile app, you can explore the [UI/UX Design on Figma](https://www.figma.com/file/kAQjs6uOJfvEJqCWCJoE8X/mobile-app-1-(Community)?type=design&node-id=0%3A1&mode=design&t=sjHetyNw9fCr3q1M-1). This Figma project provides insights into the app's design elements, user interface flow, and interactive features.
+
+Feel free to navigate through the Figma project to get a better understanding of the app's look and feel. The design showcases the user-centric approach of *BLOOMi*, ensuring a seamless and engaging experience for both counselors and students.
+
+By clicking on the provided link, you will be directed to the Figma page where you can explore the UI/UX design in detail.
+
+![Figma Design](https://img.shields.io/badge/Figma%20Design-Explore%20UI%2FUX%20Design-blue?style=for-the-badge&logo=figma&logoColor=white)
+
+
 
 ### Group Members
 
