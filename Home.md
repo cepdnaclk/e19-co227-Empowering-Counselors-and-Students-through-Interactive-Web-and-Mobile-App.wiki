@@ -156,6 +156,8 @@ The Bloomi Student Support Web App harnesses the power of modern technologies to
 
 By combining the power of Flutter, Firebase, and MySQL, the Bloomi Student Support Web App delivers an efficient, user-centric, and secure platform for students and counseling staff to connect and engage seamlessly.
 
+###Basic Ui/Ux design
+<iframe style="border: 1px solid rgba(0, 0, 0, 0.1);" width="800" height="450" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FkAQjs6uOJfvEJqCWCJoE8X%2Fmobile-app-1-(Community)%3Ftype%3Ddesign%26node-id%3D0%253A1%26mode%3Ddesign%26t%3DsjHetyNw9fCr3q1M-1" allowfullscreen></iframe>
 
 ### Group Members
 
