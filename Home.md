@@ -158,7 +158,7 @@ By combining the power of Flutter, Firebase, and MySQL, the Bloomi Student Suppo
 
 ###Basic Ui/Ux design
 
-<p align="center"><img align="center" alt="GIF" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2FkAQjs6uOJfvEJqCWCJoE8X%2Fmobile-app-1-(Community)%3Ftype%3Ddesign%26node-id%3D0%253A1%26mode%3Ddesign%26t%3DsjHetyNw9fCr3q1M-1"></p>
+<p align="center"><img align="center" alt="GIF" src="https://www.figma.com/file/kAQjs6uOJfvEJqCWCJoE8X/mobile-app-1-(Community)?type=design&node-id=0%3A1&mode=design&t=sjHetyNw9fCr3q1M-1"></p>
 
 ### Group Members
 
