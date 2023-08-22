@@ -168,6 +168,9 @@ By clicking on the provided link, you will be directed to the Figma page where y
 
 
 
+![](https://github.com/cepdnaclk/e19-co227-Empowering-Counselors-and-Students-through-Interactive-Web-and-Mobile-App/blob/main/docs/Ui%3AUx.png)
+
+
 ### Group Members
 
 -  E/19/087 Dissanayaka M.A.S.R. [email](mailto:e19087@eng.pdn.ac.lk)
