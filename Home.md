@@ -170,7 +170,8 @@ By clicking on the provided link, you will be directed to the Figma page where y
 
 
 
-![](https://github.com/cepdnaclk/e19-co227-Empowering-Counselors-and-Students-through-Interactive-Web-and-Mobile-App/blob/main/docs/Ui%3AUx.png)
+
+![](https://github.com/cepdnaclk/e19-co227-Empowering-Counselors-and-Students-through-Interactive-Web-and-Mobile-App/blob/main/docs/Ui%20Design.png)
 
 
 ### Group Members
