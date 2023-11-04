@@ -15,8 +15,9 @@
   - [Basic Features](#basic-features)
   - [Additional Features](#additional-features)
 - [Intended Users](#intended-users)
-- [Tech-Stack](#tech-stack)
-- [Team Members](#team-members)
+- [Technology Stack](#technology-stack)
+- [UI/UX Design](#uiux-design)
+- [Group Members](#group-members)
   
 
 
