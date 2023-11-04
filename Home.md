@@ -16,7 +16,7 @@
   - [Additional Features](#additional-features)
 - [Intended Users](#intended-users)
 - [Tech-Stack](#tech-stack)
-- [Team Members](#team members)
+- [Team Members](#team-members)
   
 
 
