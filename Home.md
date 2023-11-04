@@ -1,7 +1,7 @@
 # [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Welcome+to+the+BLOOMi+wiki!)](https://git.io/typing-svg)
 ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-%23039BE5.svg?style=for-the-badge&logo=firebase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300758F.svg?style=for-the-badge&logo=mysql&logoColor=white)
+<!-- ![MySQL](https://img.shields.io/badge/MySQL-%2300758F.svg?style=for-the-badge&logo=mysql&logoColor=white) -->
 <br>
 
 ![](https://github.com/cepdnaclk/e19-co227-Empowering-Counselors-and-Students-through-Interactive-Web-and-Mobile-App/blob/main/docs/counselling.jpeg)
@@ -141,8 +141,8 @@ The Bloomi Student Support Web App harnesses the power of modern technologies to
 - **Back-End:**
   - **Firebase:** The back-end is built on Firebase, Google's cloud-based platform. Firebase provides authentication, real-time database capabilities, and cloud functions, ensuring seamless data management and synchronization.
 
-- **Database:**
-  - **MySQL:** The app utilizes MySQL, an open-source relational database management system, to store and manage structured data efficiently.
+<!-- - **Database:**
+  - **MySQL:** The app utilizes MySQL, an open-source relational database management system, to store and manage structured data efficiently.-->
 
 - **Authentication and Security:**
   - **Firebase Authentication:** Firebase Authentication is integrated to handle secure user authentication using various methods such as email, social media accounts, and more.
